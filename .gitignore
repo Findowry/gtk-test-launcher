@@ -1,0 +1,17 @@
+# Derlenmiş ikililer
+/gtk-tester
+/libexec/
+
+# Nesne ve geçici derleme dosyaları
+*.o
+*.d
+*.a
+*.so
+*.out
+
+# Editör ve sistem dosyaları
+*.swp
+*.swo
+*~
+.DS_Store
+compile_commands.json
