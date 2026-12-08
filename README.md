@@ -162,4 +162,4 @@ Tüm test pencerelerinde GTK görünümünü, hover/active/focus durumlarını v
 
 ## Lisans
 
-Bu proje [MIT No Attribution (MIT-0)](LICENSE) lisansı altında lisanslanmıştır.
+Bu proje, tercihinize bağlı olarak [MIT No Attribution (MIT-0)](LICENSE) veya [WTFPL v2](LICENSE) altında **çift lisanslıdır** (`MIT-0 OR WTFPL`).
