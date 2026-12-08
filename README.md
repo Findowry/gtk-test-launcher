@@ -27,11 +27,6 @@ Derleme için aşağıdaki paketler ve araçlar gereklidir:
 - `gtk4` geliştirme dosyaları
 - `libadwaita-1` geliştirme dosyaları
 
-Örnek kurulum komutları:
-
-- **Arch Linux:** `sudo pacman -S gcc make pkgconf gtk3 gtk4 libadwaita`
-- **Ubuntu / Debian:** `sudo apt install build-essential pkg-config libgtk-3-dev libgtk-4-dev libadwaita-1-dev`
-- **Fedora:** `sudo dnf install gcc make pkgconf-pkg-config gtk3-devel gtk4-devel libadwaita-devel`
 
 ---
 
@@ -134,7 +129,7 @@ GTK_CSD=0 ./libexec/gtk-tester-gtk4 --ssd
 ---
 
 ### Wayland / X11 ve Tema Test İpuçları
-
+Bu uygulama hem Wayland hem X Sunucusu desteklidir.
 - **Wayland vs X11 karşılaştırması:** Herhangi bir modu X11 (veya XWayland) üzerinden denemek için başına `GDK_BACKEND=x11` ekleyebilirsiniz:
   ```bash
   GDK_BACKEND=x11 ./gtk-tester
@@ -144,6 +139,9 @@ GTK_CSD=0 ./libexec/gtk-tester-gtk4 --ssd
   ```bash
   GTK_THEME=Adwaita:dark ./gtk-tester
   ```
+
+**Önemli**: Özel GTK teması testi `$XDG_CONFIG_HOME/gtk-3.0/gtk.css` veya `$XDG_CONFIG_HOME/gtk-4.0/gtk.css` değiştirilip tema haline getirildiyse işe yaramaz çünkü orası önceliklidir, uygulama orayı esas alır ve GTK tema kuralını büyük ölçüde yok sayar. (duruma göre değişebilir)
+
 
 ---
 
